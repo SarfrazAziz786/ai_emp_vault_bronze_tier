@@ -1,0 +1,1 @@
+Test drop for Bronze
